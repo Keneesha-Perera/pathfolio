@@ -31,7 +31,8 @@ router.get('/', async (req, res) => {
         skills: {
           select: {
             proficiency: true,
-            skill: { select: { name: true, category: true } },
+            category: true,
+            skill: { select: { name: true } },
           },
         },
             projects: {

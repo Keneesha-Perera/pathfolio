@@ -11,7 +11,8 @@ interface DirectoryUser {
   createdAt: string;
   skills: {
     proficiency: string | null;
-    skill: { name: string; category: string | null };
+    category: string | null;
+    skill: { name: string };
   }[];
   projects: {
     id: number;
