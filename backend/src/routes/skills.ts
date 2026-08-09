@@ -3,19 +3,17 @@ import prisma from '../prismaClient';
 
 const router = Router();
 
-// Create a new skill
 router.post('/', async (req, res) => {
   try {
-    const { name, category } = req.body;
+    const { name } = req.body;
 
-    // If skill already exists, just return it instead of erroring
     const existing = await prisma.skill.findUnique({ where: { name } });
     if (existing) {
       return res.status(200).json(existing);
     }
 
     const skill = await prisma.skill.create({
-      data: { name, category },
+      data: { name },
     });
 
     res.status(201).json(skill);

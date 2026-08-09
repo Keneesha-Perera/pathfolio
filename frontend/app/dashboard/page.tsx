@@ -14,11 +14,13 @@ import AddSkillForm from './AddSkillForm';
 import AddProjectForm from './AddProjectForm';
 import SkillGapAnalyzer from './SkillGapAnalyzer';
 import Link from 'next/link';
+import SkillChart from './SkillChart';
 
 interface Skill {
   skillId: number;
   proficiency: string | null;
-  skill: { id: number; name: string; category: string | null };
+  category: string | null;
+  skill: { id: number; name: string };
 }
 
 interface Project {
@@ -292,6 +294,10 @@ export default function DashboardPage() {
                 )}
                 <AddProjectForm onProjectAdded={handleRefresh} />
               </div>
+            </div>
+
+            <div className="mt-6">
+              <SkillChart skills={skills} />
             </div>
 
             <div className="mt-6">

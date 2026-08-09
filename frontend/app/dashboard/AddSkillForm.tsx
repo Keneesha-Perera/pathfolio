@@ -21,8 +21,8 @@ export default function AddSkillForm({ onSkillAdded }: { onSkillAdded: () => voi
       const token = getToken();
       if (!token) throw new Error('Not logged in');
 
-      const skill = await createSkill(name, category, token);
-      await attachSkillToUser(skill.id, proficiency, token);
+      const skill = await createSkill(name, token);
+      await attachSkillToUser(skill.id, proficiency, category, token);
 
       setName('');
       setCategory('');

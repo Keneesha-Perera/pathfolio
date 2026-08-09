@@ -24,7 +24,6 @@ model User {
 model Skill {
   id       Int      @id @default(autoincrement())
   name     String   @unique
-  category String?
 
   users    UserSkill[]
 }
@@ -33,6 +32,7 @@ model UserSkill {
   userId      Int
   skillId     Int
   proficiency String?
+  category    String?
 
   user  User  @relation(fields: [userId], references: [id])
   skill Skill @relation(fields: [skillId], references: [id])

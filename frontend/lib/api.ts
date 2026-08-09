@@ -42,24 +42,29 @@ export async function getUserProjects(userId: number) {
   return res.json();
 }
 
-export async function createSkill(name: string, category: string, token: string) {
+export async function createSkill(name: string, token: string) {
   const res = await fetch(`${API_URL}/skills`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ name, category }),
+    body: JSON.stringify({ name }),
   });
   if (!res.ok) throw new Error('Failed to create skill');
   return res.json();
 }
 
-export async function attachSkillToUser(skillId: number, proficiency: string, token: string) {
+export async function attachSkillToUser(
+  skillId: number,
+  proficiency: string,
+  category: string,
+  token: string
+) {
   const res = await fetch(`${API_URL}/user-skills`, {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
       Authorization: `Bearer ${token}`,
     },
-    body: JSON.stringify({ skillId, proficiency }),
+    body: JSON.stringify({ skillId, proficiency, category }),
   });
   if (!res.ok) {
     const error = await res.json();
