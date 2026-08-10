@@ -68,7 +68,7 @@ export default function SkillChart({ skills }: { skills: Skill[] }) {
             <PolarGrid stroke="#E5E1D8" />
             <PolarAngleAxis dataKey="category" tick={{ fill: '#5B5952', fontSize: 12 }} />
             <PolarRadiusAxis domain={[0, 3]} tickCount={4} tick={{ fill: '#8A877D', fontSize: 10 }} />
-            <Radar dataKey="level" stroke="#4F46E5" fill="#4F46E5" fillOpacity={0.25} />
+            <Radar dataKey="level" stroke="#2A3B52" fill="#2A3B52" fillOpacity={0.2} />
           </RadarChart>
         </ResponsiveContainer>
       ) : (
@@ -77,7 +77,7 @@ export default function SkillChart({ skills }: { skills: Skill[] }) {
             <CartesianGrid stroke="#E5E1D8" horizontal={false} />
             <XAxis type="number" domain={[0, 3]} ticks={[1, 2, 3]} tick={{ fill: '#8A877D', fontSize: 11 }} />
             <YAxis type="category" dataKey="name" tick={{ fill: '#5B5952', fontSize: 12 }} width={90} />
-            <Bar dataKey="level" fill="#4F46E5" radius={[0, 4, 4, 0]} barSize={16} />
+            <Bar dataKey="level" fill="#2A3B52" radius={[0, 4, 4, 0]} barSize={16} />
           </BarChart>
         </ResponsiveContainer>
       )}

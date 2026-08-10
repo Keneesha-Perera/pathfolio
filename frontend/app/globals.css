@@ -1,16 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --background: #FAF9F6;
-  --foreground: #1A1A1A;
+  --background: #F7F4EC;
+  --foreground: #1B2430;
   --surface: #FFFFFF;
-  --border: #E5E1D8;
-  --muted: #5B5952;
-  --muted-soft: #8A877D;
-  --accent: #4F46E5;
-  --accent-hover: #4338CA;
-  --accent-soft: #EEF2FF;
-  --accent-soft-border: #E0E7FF;
+  --border: #DCD5C4;
+  --muted: #6B6659;
+  --muted-soft: #9C9587;
+  --trail: #2A3B52;
+  --trail-hover: #1F2C3E;
+  --trail-soft: #E7EAEF;
+  --waypoint: #C97B3B;
+  --waypoint-soft: #F7E9D9;
 }
 
 @theme inline {
@@ -19,16 +20,14 @@
   --color-surface: var(--surface);
   --color-border: var(--border);
   --color-muted: var(--muted);
-  --color-muted-soft: var(--muted-soft);
-  --color-accent: var(--accent);
-  --color-accent-hover: var(--accent-hover);
-  --color-accent-soft: var(--accent-soft);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-trail: var(--trail);
+  --color-waypoint: var(--waypoint);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-mono: var(--font-mono);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
 }
