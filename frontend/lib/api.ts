@@ -183,3 +183,22 @@ export async function getDirectory(skillFilter?: string) {
   if (!res.ok) throw new Error('Failed to fetch directory');
   return res.json();
 }
+
+export async function updateProfile(
+  data: { name?: string; email?: string; currentPassword?: string; newPassword?: string },
+  token: string
+) {
+  const res = await fetch(`${API_URL}/users/me`, {
+    method: 'PUT',
+    headers: {
+      'Content-Type': 'application/json',
+      Authorization: `Bearer ${token}`,
+    },
+    body: JSON.stringify(data),
+  });
+  if (!res.ok) {
+    const error = await res.json();
+    throw new Error(error.error || 'Failed to update profile');
+  }
+  return res.json();
+}

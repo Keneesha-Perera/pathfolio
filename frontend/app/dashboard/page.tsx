@@ -158,6 +158,9 @@ export default function DashboardPage() {
             <Link href="/directory" className="text-sm font-medium text-[#2A3B52] hover:underline">
               Directory
             </Link>
+            <Link href="/settings" className="text-sm font-medium text-[#2A3B52] hover:underline">
+              Settings
+            </Link>
             <button
               onClick={handleLogout}
               className="text-sm font-medium text-[#6B6659] hover:text-red-700 transition-colors"
