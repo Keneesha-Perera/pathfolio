@@ -2,9 +2,6 @@
 
 An AI-powered career portfolio tracker for developers — track your skills and projects, visualize your growth, and get AI-generated feedback on your readiness for a target role.
 
-**🔗 Live app:** https://pathfolio-phi.vercel.app
-**📝 Sign up directly:** https://pathfolio-phi.vercel.app/signup
-
 ## Features
 
 - **Authentication** - secure signup/login with hashed passwords (bcrypt) and JWT sessions
